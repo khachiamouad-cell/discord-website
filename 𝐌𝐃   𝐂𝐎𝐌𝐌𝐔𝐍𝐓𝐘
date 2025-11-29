@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عرض السيرفر</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #5865f2, #23272a);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+    p.subtitle {
+      font-size: 18px;
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #2e2e2e;
+    }
+    .join-btn {
+      display: inline-block;
+      background: #5865f2;
+      color: #fff;
+      padding: 15px 30px;
+      border-radius: 10px;
+      font-size: 18px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: 0.2s;
+    }
+    .join-btn:hover {
+      background: #4752c4;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.6;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مرحباً بك في سيرفر الديسكورد</h1>
+    <p class="subtitle">أكبر مجتمع لتبادل الخبرات، الضحك، والصداقة!</p>
+  </header>
+
+  <div class="section">
+    <div class="card">
+      <h2>🎧 ماذا يقدم السيرفر؟</h2>
+      <p>• رومات دعم و مساعدة<br>• فعاليات و مسابقات يومية<br>• بوتات ممتعة و احترافية<br>• مجتمع محترم و نشيط</p>
+    </div>
+
+    <div class="card">
+      <h2>🔥 لماذا تنضم إلينا؟</h2>
+      <p>ستجد جو جميل، ناس محترمة، و بيئة مزيانة للمرح و التواصل.</p>
+    </div>
+
+    <div class="card">
+      <h2>📩 رابط الانضمام</h2>
+      <a class="join-btn" href="#">انضم الآن</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 سيرفر الديسكورد – جميع الحقوق محفوظة
+  </footer>
+</body>
+</html>
